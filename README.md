@@ -1,4 +1,5 @@
 # 211-activity-repo
 
-line
-line 2 from partner1 branch
+line 1 from step 1
+line 2
+line 3
